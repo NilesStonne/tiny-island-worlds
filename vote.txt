@@ -1,0 +1,14 @@
+# Extra worlds for the vote. One line for each:
+#
+#   number | name | one or two short sentences | picture
+#
+# - 1 to 16 are built into the display. Yours start at 17, and 31 is the last.
+# - Never give a number to another world, because the votes are stored by number.
+#   To take a world out of the vote, put a # in front of its line.
+# - The picture may be left out. It is the name of a file in the folder "pictures"
+#   (png, jpg or webp, square, best 256 x 256 or smaller), written exactly the same way.
+# - A line with a mistake in it is skipped. The others still work.
+#
+# Example, without the #:
+# 17 | Submarine | A grumpy octopus keeps knocking on the window. | submarine.png
+
