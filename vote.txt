@@ -1,4 +1,4 @@
-# Extra worlds for the vote. One line for each:
+# Extra worlds for the vote. Write one line for each:
 #
 #   number | name | one or two short sentences | picture
 #
