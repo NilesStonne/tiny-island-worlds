@@ -16,3 +16,4 @@
 18 | Mountain lodge | A cable car, a warm lodge and a goat on the roof. One of the snow heaps is watching you. | lodge.png
 19 | Canal boat | A houseboat with flowers on the roof. Some days it's moored in an old town, on others it sets off for the next one. | canal.png
 20 | Under the floorboards | Tiny folk, four inches tall, live below the floor. A matchbox is a bed, a thimble is a stool, and the cat must never find out. | floorboards.png
+21 | Restaurant kitchen | Orders pile up, a pan catches fire and a tower of plates wobbles. The cat waits at the back door for its share. | kitchen.png
